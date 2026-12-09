@@ -385,6 +385,18 @@ export function CrackedReactDev() {
           </Link>
           {" (demo below)"}
         </li>
+        <li>
+          <Link
+            href="https://gridplayground.com/"
+            target="_blank"
+            className="text-primary hover:text-primary/80 underline underline-offset-2"
+          >
+            Grid Playground
+          </Link>
+          {
+            " - Animated dot-grid generator built from stacked layers. Each layer picks a shape (dot, triangle, rectangle, rounded square, rounded star, binary or ASCII), a noise mode that decides which cells light up (random, smooth noise, fractal, snakes, connected blobs, drift, gradient or image), a region, and its own size, gap, density, threshold, speed, fill and stroke. Seeds and saved presets make a look repeatable. Exports a standalone HTML file, a React component, or a PNG at any size with an optional transparent background. The whole app is a single 45 KB HTML page (screenshot below)"
+          }
+        </li>
       </ul>
 
       <p className="mt-4">
@@ -405,6 +417,26 @@ export function CrackedReactDev() {
           />
           Your browser does not support the video tag.
         </GalleryVideo>
+      </div>
+
+      <p className="mt-4">
+        <Link
+          href="https://gridplayground.com/"
+          target="_blank"
+          className="text-primary hover:text-primary/80 underline underline-offset-2"
+        >
+          Grid Playground
+        </Link>
+        {" with the Night bloom preset:"}
+      </p>
+      <div className="my-6">
+        <GalleryImage
+          src="/blog/cracked_react_dev/grid_playground_night_bloom.webp"
+          alt="Grid Playground's Night bloom preset: three rounded-square bloom layers in purple, teal and yellow over a pollen dot layer, with the layer settings panel open"
+          width={2000}
+          height={1273}
+          className="w-full max-w-2xl rounded-lg mx-auto"
+        />
       </div>
 
       <h4>Thumbnail & Visual Tools</h4>
