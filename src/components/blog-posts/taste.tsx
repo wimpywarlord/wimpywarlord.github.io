@@ -1092,6 +1092,16 @@ setTransform(
         </a>
         {" — what a clean dashboard looks like."}
       </p>
+
+      <div className="my-6">
+        <GalleryImage
+          src="/blog/taste/voice_input_pixel_spectrum.webp"
+          alt="Two dark voice-input composers in a listening state, each with the audio level drawn as a strip of rainbow pixels rising from the bottom edge"
+          width={976}
+          height={600}
+          className="w-full max-w-2xl rounded-lg mx-auto"
+        />
+      </div>
     </div>
   );
 }
