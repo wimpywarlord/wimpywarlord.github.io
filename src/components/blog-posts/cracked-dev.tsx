@@ -1,10 +1,11 @@
 "use client";
 /* eslint-disable react/no-unescaped-entities */
 
-import { useState } from "react";
+import { Check, Copy } from "lucide-react";
 import Link from "next/link";
-import { GalleryVideo, GalleryImage } from "@/components/gallery";
-import { Copy, Check } from "lucide-react";
+import { useState } from "react";
+
+import { GalleryImage, GalleryVideo } from "@/components/gallery";
 
 // Helper component for text highlighting
 const Highlight = ({ children }: { children: React.ReactNode }) => {
@@ -1945,7 +1946,6 @@ export function CrackedReactDev() {
       </ul>
 
       <h4>Icons</h4>
-      <p>Only two libraries you need for icons:</p>
       <ul className="space-y-2">
         <li>
           <Link
@@ -2010,6 +2010,16 @@ export function CrackedReactDev() {
             Lucide Animated
           </Link>
           {" - Beautifully crafted animated icons, open-source (MIT License)"}
+        </li>
+        <li>
+          <Link
+            href="https://www.heroicons-animated.com/"
+            target="_blank"
+            className="text-primary hover:text-primary/80 underline underline-offset-2"
+          >
+            Heroicons Animated
+          </Link>
+          {" - Animated Heroicons in outline and solid styles. Install the React package or copy individual icons with the shadcn CLI"}
         </li>
         <li>
           <Link
