@@ -2023,6 +2023,16 @@ export function CrackedReactDev() {
         </li>
         <li>
           <Link
+            href="https://madeofjelly.com/"
+            target="_blank"
+            className="text-primary hover:text-primary/80 underline underline-offset-2"
+          >
+            Jelly
+          </Link>
+          {" - Animated icons and interactive React components. Download the TypeScript source or export icons as SVG, HTML or Lottie"}
+        </li>
+        <li>
+          <Link
             href="https://www.itshover.com/icons"
             target="_blank"
             className="text-primary hover:text-primary/80 underline underline-offset-2"
